@@ -1,0 +1,15 @@
+C:\codigosvisual\say_hello\bin\Debug\net6.0\say_hello.exe
+C:\codigosvisual\say_hello\bin\Debug\net6.0\say_hello.deps.json
+C:\codigosvisual\say_hello\bin\Debug\net6.0\say_hello.runtimeconfig.json
+C:\codigosvisual\say_hello\bin\Debug\net6.0\say_hello.dll
+C:\codigosvisual\say_hello\bin\Debug\net6.0\say_hello.pdb
+C:\codigosvisual\say_hello\obj\Debug\net6.0\say_hello.GeneratedMSBuildEditorConfig.editorconfig
+C:\codigosvisual\say_hello\obj\Debug\net6.0\say_hello.AssemblyInfoInputs.cache
+C:\codigosvisual\say_hello\obj\Debug\net6.0\say_hello.AssemblyInfo.cs
+C:\codigosvisual\say_hello\obj\Debug\net6.0\say_hello.csproj.CoreCompileInputs.cache
+C:\codigosvisual\say_hello\obj\Debug\net6.0\say_hello.sourcelink.json
+C:\codigosvisual\say_hello\obj\Debug\net6.0\say_hello.dll
+C:\codigosvisual\say_hello\obj\Debug\net6.0\refint\say_hello.dll
+C:\codigosvisual\say_hello\obj\Debug\net6.0\say_hello.pdb
+C:\codigosvisual\say_hello\obj\Debug\net6.0\say_hello.genruntimeconfig.cache
+C:\codigosvisual\say_hello\obj\Debug\net6.0\ref\say_hello.dll
